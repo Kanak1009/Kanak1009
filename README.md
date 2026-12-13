@@ -3,13 +3,13 @@
 I'm an MSc Computer Science student at MIT World Peace University, Pune, and a backend developer. I build REST APIs, authentication systems, and database-backed applications, and I'm interested in cloud infrastructure and applied machine learning.
 
 ## 🛠 Tech Stack
-- **Languages:** Go, Python, JavaScript, Rust
-- **Backend:** Go (Gin), Django, FastAPI, Node.js, Express
-- **Databases:** PostgreSQL, MySQL, Firebase Firestore, Redis, DynamoDB
+- **Languages:** Go, Python, JavaScript,
+- **Backend:** Go (Gin), Django, FastAPI, Node.js
+- **Databases:** PostgreSQL, MySQL, Firebase Firestore
 - **Cloud & DevOps:** Google Cloud, AWS (RDS, EC2), Docker
-- **Auth & Security:** JWT, OTP and magic-link auth, refresh token rotation, HttpOnly cookies
-- **ML / Data:** scikit-learn, LSTM / BiLSTM, geospatial analysis
-- **Tools:** Git, GitHub, Postman, LaTeX
+- **Auth & Security:** JWT, OTP and magic-link auth
+- **ML / Data:** scikit-learn, LSTM / BiLSTM
+- **Tools:** Git, GitHub, Postman
 
 ## 🚀 Featured Projects
 - **[BioVote](https://github.com/Kanak1009/BioVote):** Go (Gin) REST API with Firebase Firestore. Includes Aadhaar and iris verification, JWT auth with role-based access, audit logs, and Docker support. Built for the ECI hackathon.
